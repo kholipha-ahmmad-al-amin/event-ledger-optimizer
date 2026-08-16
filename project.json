@@ -1,0 +1,17 @@
+{
+  "number": 388,
+  "name": "event-ledger-optimizer",
+  "title": "Event Ledger Optimizer",
+  "niche": "event-sourced balance reconstruction",
+  "target_user": "backend architects",
+  "primary_skill": "PostgreSQL event sourcing",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "choose a better allocation or sequence under constraints for event-sourced balance reconstruction.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain event-ledger addresses event-sourced balance reconstruction; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 39,
+  "workflow_index": 8
+}
